@@ -1,0 +1,3 @@
+Test Name: test_calculate_total
+Error: expected 100 but was 120
+Stack Trace: at order_service.py, line 45
